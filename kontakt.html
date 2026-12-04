@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Kontakt - Betragslotse Desktop</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <nav aria-label="Hauptnavi">
+                <a href="index.html">Betragslotse Desktop - Shop</a>
+                <a href="kontakt.html" aria-current="page">Kontakt</a>
+                <a href="lizenz.html">Lizenz</a>
+                <a href="ueberUns.html">Über uns</a>
+            </nav>
+        </header>
+        <main>
+            <h1>Kontakt</h1>
+            <p>Hast du Fragen zu Betragslotse Desktop oder zum Kauf?</p>
+
+            <section>
+                <h2>Kundensupport</h2>
+                <p>Betragslotse Software | Wien, Österreich</p>
+                <p>E-Mail: support@betragslotse.example</p>
+                <p>Das ist eine Beispieladresse für diesen Demoshop. Sie empfängt keine Nachrichten.</p>
+            </section>
+
+
+            <section>
+                <h2>Kontaktformular</h2>
+                <p>Dieses FOrmular ist eine Demostration. Bitte verwende nur fiktive/erfundene Angaben. Es werden keine Eingaben versendet. </p>
+
+                <form id="demokontakt">
+                    <p>
+                        <label for="email">Email-Adresse (Pflichtfeld)</label>
+                        <input autocomplete="off" required id="email" type="email" >
+                    </p>
+
+                    <p>
+                        <label for="nachricht">Nachricht (Pflichtfeld)</label>
+                        <textarea id="nachricht" rows="5" autocomplete="off" required></textarea>
+                    </p>
+
+                    <button type="submit">Senden simulieren</button>
+                    <p id="kontaktstatus" role="status"></p>
+
+
+                </form>
+            </section>
+
+            <script>
+                const formular = document.getElementById("demokontakt");
+
+                formular.addEventListener("submit", function (event){
+                    event.preventDefault();
+
+                    document.getElementById("kontaktstatus").textContent = "Abgeschlossen. (Es wurden keine Nachrichten versendet.)"
+
+                    formular.reset();
+                });
+            </script>
+
+        </main>
+
+        <footer>
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutz</a>
+            <a href="medien.html">Medien und Lizenzen</a>
+            <a href="barrierefreiheit.html">Barrierefreiheit</a>
+        </footer>
+    </body>
+</html>
